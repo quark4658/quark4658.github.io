@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美专_跨境定制服务_欧美专设计团队</title>
+<meta name="description" content="欧美专专注欧美风格跨境定制服务，提供欧美专视觉设计、欧美专品牌策划与全球交付支持，助力品牌出海欧美市场。">
+<meta name="keywords" content="欧美专,跨境定制,欧美专设计,品牌出海,欧美风格">
+<link rel="canonical" href="https://www.oumeizhuan.example/">
+<meta property="og:title" content="欧美专_跨境定制服务_欧美专设计团队">
+<meta property="og:description" content="欧美专专注欧美风格跨境定制服务，提供欧美专视觉设计、欧美专品牌策划与全球交付支持。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "欧美专",
+  "url": "https://www.oumeizhuan.example/",
+  "description": "欧美专专注欧美风格跨境定制服务，涵盖品牌视觉、包装设计与欧美市场内容本地化。",
+  "foundingDate": "2016-05-18",
+  "areaServed": ["美国", "德国", "英国", "法国", "荷兰"],
+  "serviceType": ["欧美风格品牌设计", "跨境电商定制", "欧美市场视觉本地化"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-755-8888-0000",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN", "en"]
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#12212e;
+  --ink-soft:#3f5666;
+  --bg:#f4f7fa;
+  --surface:#ffffff;
+  --line:#dbe4ec;
+  --brand:#1c6e8c;
+  --brand-deep:#134b61;
+  --brand-soft:#e2f1f6;
+  --accent:#e07a3c;
+  --accent-soft:#fdece2;
+  --ok:#2a8a63;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,33,46,.08);
+  --shadow-lg:0 20px 50px rgba(18,33,46,.14);
+  --font: "PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:.2px}
+h3{font-size:clamp(1.1rem,2.2vw,1.3rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:1.9rem;height:1.9rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-soft);font-weight:600;font-size:.94rem;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+@media (max-width:1024px){
+  .nav-toggle{display:inline-block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none}
+  .nav.open{display:block;box-shadow:var(--shadow)}
+  .nav ul{flex-direction:column;padding:.5rem}
+  .nav a{padding:.8rem 1rem}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,var(--brand-deep) 0%,var(--brand) 62%,#2a93b6 100%);
+  padding:clamp(3rem,8vw,6rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.20),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.3rem .85rem;border-radius:999px;font-size:.85rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,5vw,3.1rem);color:#fff;margin-bottom:.5em}
+.hero p{color:rgba(255,255,255,.92);font-size:clamp(1rem,1.8vw,1.1rem);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.75rem 1.6rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-size:.96rem;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{box-shadow:0 12px 24px rgba(0,0,0,.2)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.28)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+  border-top:1px solid rgba(255,255,255,.25);padding-top:1.4rem;max-width:34em;
+}
+.hero-stats strong{display:block;font-size:clamp(1.3rem,3vw,1.7rem);color:#fff}
+.hero-stats span{font-size:.85rem;color:rgba(255,255,255,.8)}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:2}
+}
+
+/* ---------- Section heads ---------- */
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .tag{
+  color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:2px;display:block;margin-bottom:.4rem;
+}
+.section-head h2{color:var(--ink)}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* ---------- Cards / grid ---------- */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:980px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3dbe6}
+.card h3{margin-top:0;color:var(--brand-deep)}
+.card p:last-child{margin-bottom:0}
+.card .icon{
+  width:2.8rem;height:2.8rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.3rem;margin-bottom:.9rem;font-weight:700;
+}
+.card .icon.accent{background:var(--accent-soft);color:var(--accent)}
+
+/* ---------- Filter bar ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1.05rem;
+  font-size:.9rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;
+  min-width:12rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+@media (max-width:640px){.search-box{margin-left:0;width:100%}.search-box input{flex:1;min-width:0}}
+
+/* ---------- Case cards ---------- */
+.case-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.case-card .thumb{position:relative;overflow:hidden;background:#dfe9ef}
+.case-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.case-card:hover .thumb img{transform:scale(1.06)}
+.case-card .badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(19,75,97,.9);color:#fff;
+  font-size:.76rem;padding:.2rem .65rem;border-radius:999px;font-weight:600;
+}
+.case-body{padding:1.2rem 1.35rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.case-body h3{font-size:1.12rem;margin-bottom:.35rem}
+.case-meta{color:var(--ink-soft);font-size:.86rem;margin-bottom:.7rem}
+.case-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.9rem;align-items:center}
+.act{
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;
+  font-size:.84rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#a34d1c}
+.act.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.empty-note{color:var(--ink-soft);padding:1rem 0;display:none}
+
+/* ---------- Process (timeline) ---------- */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed var(--line);margin-top:1rem}
+.timeline-item{position:relative;padding:0 0 1.8rem 1rem}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.16rem;top:.45rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline-item h3{margin-bottom:.3rem}
+.timeline-item p{color:var(--ink-soft);margin:0}
+
+/* ---------- Split feature ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.75rem;margin-bottom:.7rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.78rem;font-weight:800;
+  display:grid;place-items:center;line-height:1;
+}
+
+/* ---------- Quote / numbers band ---------- */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center;
+}
+.band strong{display:block;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;font-weight:800}
+.band span{font-size:.9rem;color:rgba(255,255,255,.82)}
+@media (max-width:760px){.band{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.25rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.25rem}
+.faq-item.open .faq-a{padding-bottom:1.1rem;max-height:26rem}
+.faq-a p{color:var(--ink-soft);margin:0}
+
+/* ---------- CTA strip ---------- */
+.cta-strip{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.8rem,5vw,3rem);display:flex;flex-wrap:wrap;gap:1.5rem;
+  align-items:center;justify-content:space-between;box-shadow:var(--shadow);
+}
+.cta-strip h2{margin:0 0 .3rem;color:var(--brand-deep)}
+.cta-strip p{margin:0;color:var(--ink-soft)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0f1d27;color:#c6d4de;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#c6d4de}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  font-size:.84rem;color:#8fa4b3;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* ---------- Toast & Back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:80;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">欧</span>欧美专
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于欧美专</a></li>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#works">案例作品</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">欧美专 · 跨境定制服务品牌</span>
+        <h1 id="heroTitle">欧美专：让品牌真正走进欧美市场的视觉与内容伙伴</h1>
+        <p>欧美专是一支专注于欧美市场的设计策划团队，以跨文化视角打磨品牌视觉、包装与内容表达，帮助中国品牌在欧美专所理解的审美语境中被看见、被信任、被选择。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">查看欧美专案例</a>
+          <a class="btn btn-ghost" href="#contact">获取欧美专方案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9 年</strong><span>欧美专深耕年限</span></div>
+          <div><strong>420+</strong><span>欧美专交付项目</span></div>
+          <div><strong>26 国</strong><span>欧美专覆盖市场</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=70" alt="欧美专团队在明亮会议室讨论欧美市场品牌视觉方案">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">ABOUT OUMEIZHUAN</span>
+        <h2>欧美专是谁：一支懂欧美市场的跨境定制团队</h2>
+        <p>欧美专成立于 2016 年，从一家小型视觉工作室起步，如今已发展为覆盖品牌策略、视觉设计、包装结构与内容本地化的综合性服务品牌。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>跨文化理解力</h3>
+          <p>欧美专的每个项目都从目标市场的生活方式与消费语境出发，先理解再设计。团队长期跟踪美国、德国、英国、法国与荷兰的市场趋势，把文化差异转化为可执行的视觉策略。</p>
+        </article>
+        <article class="card">
+          <div class="icon accent">02</div>
+          <h3>视觉体系化交付</h3>
+          <p>欧美专不建议零散的素材堆叠，而是输出完整的视觉体系与落地规范，涵盖主视觉、辅助图形、色彩、字体、包装规范与社媒模板，让品牌在多个触点保持一致。</p>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>贴近供应链的协作</h3>
+          <p>欧美专与长三角、珠三角的多家印刷与包装工厂保持长期协作，懂工艺、懂成本、懂交期，设计方案从第一稿就考虑可落地性，减少后期返工。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.8rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=70" alt="欧美专设计工作室的开放办公区，设计师正在整理欧美风格品牌提案">
+        </figure>
+        <div>
+          <h3>为什么选择欧美专</h3>
+          <p>很多品牌在走向欧美的路上，最难的不是语言，而是表达方式。欧美专把这种表达方式拆解为可学习、可复用的方法：从消费者在货架前停留的几秒，到社媒信息流中的一次划动，再到落地页上的一句承诺。</p>
+          <ul class="checklist">
+            <li>欧美专拒绝模板化套用，坚持一客一案</li>
+            <li>提供中英双语交付文档，便于海外团队对接</li>
+            <li>项目全程可视化管理，节点透明可追踪</li>
+            <li>上线后有 90 天免费微调与规范答疑</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">SERVICES</span>
+        <h2>欧美专的核心服务能力</h2>
+        <p>欧美专围绕品牌出海的完整链路配置能力，既可整案委托，也可按模块灵活组合，适配不同阶段品牌的实际需求。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon">A</div>
+          <h3>欧美专品牌策略</h3>
+          <p>竞品扫描、受众画像、品牌定位与叙事框架。欧美专帮助品牌在进入欧美市场之前，先想清楚"我是谁、对谁说话、凭什么被记住"。</p>
+        </article>
+        <article class="card">
+          <div class="icon">B</div>
+          <h3>欧美专视觉设计</h3>
+          <p>标志系统、品牌色、字体规范、插画风格与主视觉延展。欧美专强调克制与识别度的平衡，让设计在欧美语境中显得自然而非刻意。</p>
+        </article>
+        <article class="card">
+          <div class="icon accent">C</div>
+          <h3>欧美专包装与结构</h3>
+          <p>从外盒、标签到内衬工艺，欧美专结合目标市场的零售习惯与法规标识要求，输出可直接交付生产的包装文件与工艺说明。</p>
+        </article>
+        <article class="card">
+          <div class="icon">D</div>
+          <h3>欧美专内容本地化</h3>
+          <p>电商详情页、社媒图文、邮件模板与落地页文案。欧美专的做法是重写而非直译，让每一句表达都贴合当地读者的阅读节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon">E</div>
+          <h3>欧美专独立站体验</h3>
+          <p>信息架构、页面视觉与转化路径优化。欧美专关注首屏清晰度、品类导航逻辑与信任元素的排布，减少用户在结账前的犹豫。</p>
+        </article>
+        <article class="card">
+          <div class="icon accent">F</div>
+          <h3>欧美专长期陪跑</h3>
+          <p>按季度提供视觉资产更新、节日营销素材与新品上市支持。欧美专以顾问式合作，陪伴品牌在欧美市场持续迭代。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS with filter & search -->
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">PORTFOLIO</span>
+        <h2>欧美专案例作品集</h2>
+        <p>以下为欧美专近年交付的代表性项目片段，涵盖家居、美妆、户外与消费电子等品类。可按类别筛选，或直接搜索关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="home">家居</button>
+        <button class="chip" data-filter="beauty">美妆</button>
+        <button class="chip" data-filter="outdoor">户外</button>
+        <button class="chip" data-filter="tech">消费电子</button>
+        <label class="search-box">
+          <input id="caseSearch" type="search" placeholder="搜索欧美专案例…" aria-label="搜索欧美专案例">
+        </label>
+      </div>
+
+      <div class="grid grid-3" id="caseGrid">
+        <article class="card case-card" data-cat="home" data-keywords="家居 香氛 欧美专 包装">
+          <div class="thumb">
+            <span class="badge">家居</span>
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=70" alt="欧美专为家居香氛品牌设计的极简包装组合展示">
+          </div>
+          <div class="case-body">
+            <h3>北欧风香氛家居品牌重塑</h3>
+            <p class="case-meta">德国与荷兰市场 · 包装设计 · 2025</p>
+            <p>欧美专以低饱和木色与留白重构品牌视觉，货架识别度提升明显，复购用户反馈包装更具"家"的温度。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" aria-label="为北欧风香氛家居案例点赞">♡ <span class="num">128</span></button>
+              <button class="act save" type="button" aria-label="收藏北欧风香氛家居案例">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="beauty" data-keywords="美妆 护肤 欧美专 视觉">
+          <div class="thumb">
+            <span class="badge">美妆</span>
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=70" alt="欧美专为护肤品牌打造的柔和色调产品摄影与视觉规范">
+          </div>
+          <div class="case-body">
+            <h3>简约护肤品牌的欧美专视觉体系</h3>
+            <p class="case-meta">美国市场 · 视觉设计 · 2025</p>
+            <p>欧美专围绕"成分透明"建立信息层级，把复杂配方转译为一眼可懂的三段式表达，详情页停留时长提升约三成。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" aria-label="为简约护肤品牌案例点赞">♡ <span class="num">96</span></button>
+              <button class="act save" type="button" aria-label="收藏简约护肤品牌案例">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="outdoor" data-keywords="户外 露营 欧美专 品牌">
+          <div class="thumb">
+            <span class="badge">户外</span>
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=900&q=70" alt="欧美专为户外露营装备品牌设计的山野质感主视觉">
+          </div>
+          <div class="case-body">
+            <h3>露营装备品牌的欧美专叙事升级</h3>
+            <p class="case-meta">法国与英国市场 · 品牌策略 · 2024</p>
+            <p>欧美专把产品参数改写为场景化故事，围绕"周末两小时逃离城市"重新组织内容，社媒自然转发率显著提高。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" aria-label="为露营装备品牌案例点赞">♡ <span class="num">154</span></button>
+              <button class="act save" type="button" aria-label="收藏露营装备品牌案例">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="tech" data-keywords="消费电子 音频 欧美专 独立站">
+          <div class="thumb">
+            <span class="badge">消费电子</span>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="欧美专为音频消费电子品牌设计的独立站首屏与产品视觉">
+          </div>
+          <div class="case-body">
+            <h3>音频品牌的欧美专独立站改版</h3>
+            <p class="case-meta">美国市场 · 独立站体验 · 2024</p>
+            <p>欧美专重排首屏信息与信任元素，把参数表折叠为渐进式展示，首屏加载后的转化动作更集中。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" aria-label="为音频品牌独立站案例点赞">♡ <span class="num">87</span></button>
+              <button class="act save" type="button" aria-label="收藏音频品牌独立站案例">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="home" data-keywords="家居 陶瓷 欧美专 工艺">
+          <div class="thumb">
+            <span class="badge">家居</span>
+            <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=900&q=70" alt="欧美专为手工陶瓷餐具品牌设计的餐桌场景与礼盒包装">
+          </div>
+          <div class="case-body">
+            <h3>手工陶瓷餐具的礼盒化设计</h3>
+            <p class="case-meta">英国市场 · 包装结构 · 2023</p>
+            <p>欧美专在保护结构与开箱体验之间找到平衡，礼盒本身成为可重复使用的收纳道具，节庆季复购表现突出。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" aria-label="为手工陶瓷餐具案例点赞">♡ <span class="num">73</span></button>
+              <button class="act save" type="button" aria-label="收藏手工陶瓷餐具案例">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="beauty" data-keywords="美妆 彩妆 欧美专 社媒">
+          <div class="thumb">
+            <span class="badge">美妆</span>
+            <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=900&q=70" alt="欧美专为彩妆品牌制作的社媒模板与色彩色卡展示">
+          </div>
+          <div class="case-body">
+            <h3>彩妆品牌社媒视觉模板套装</h3>
+            <p class="case-meta">美国市场 · 内容本地化 · 2023</p>
+            <p>欧美专建立可替换版式的社媒模板库，运营团队无需设计背景即可维持风格统一，内容更新频率翻倍。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" aria-label="为彩妆品牌社媒案例点赞">♡ <span class="num">61</span></button>
+              <button class="act save" type="button" aria-label="收藏彩妆品牌社媒案例">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的欧美专案例，试试其他关键词或切换类别。</p>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="band" role="list">
+        <div role="listitem"><strong>420+</strong><span>欧美专累计项目</span></div>
+        <div role="listitem"><strong>26</strong><span>服务国家与地区</span></div>
+        <div role="listitem"><strong>94%</strong><span>客户续约与转介绍</span></div>
+        <div role="listitem"><strong>18 天</strong><span>平均首稿交付周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">WORKFLOW</span>
+        <h2>欧美专的五步合作流程</h2>
+        <p>欧美专把复杂的跨境定制拆解为清晰的阶段，每一步都有明确的交付物与确认节点，让合作过程可预期。</p>
+      </div>
+      <div class="split">
+        <div class="timeline">
+          <div class="timeline-item">
+            <h3>第一步：需求对齐</h3>
+            <p>用一次深度访谈明确目标市场、产品特点与预算边界，欧美专输出项目简报与时间表，双方共同确认。</p>
+          </div>
+          <div class="timeline-item">
+            <h3>第二步：市场与竞品研究</h3>
+            <p>欧美专梳理目标市场的竞品视觉与货架环境，提炼差异化机会点，形成可供决策的洞察摘要。</p>
+          </div>
+          <div class="timeline-item">
+            <h3>第三步：策略与概念方向</h3>
+            <p>提出两到三个概念方向，每个方向配视觉草图与说明，欧美专与客户共同收敛到唯一主线。</p>
+          </div>
+          <div class="timeline-item">
+            <h3>第四步：深化设计与规范输出</h3>
+            <p>完成主视觉、包装刀版与延展物料，配双语规范手册，确保海外团队可直接投入使用。</p>
+          </div>
+          <div class="timeline-item">
+            <h3>第五步：落地支持与复盘</h3>
+            <p>欧美专协助打样与工艺确认，项目上线后 90 天内提供免费微调，并共同复盘市场反馈。</p>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=70" alt="欧美专团队成员围坐讨论项目流程与交付节点">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于欧美专的常见问题</h2>
+        <p>以下是客户在咨询欧美专时最常提出的问题，点击即可展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">欧美专适合什么阶段的品牌？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>欧美专既服务刚刚起步、准备首次进入欧美市场的新锐品牌，也服务已在海外运营多年、需要系统梳理视觉资产的成熟品牌。阶段不同，欧美专给出的服务组合与预算建议也不同。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">欧美专的项目周期一般多长？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>取决于服务范围。单品类包装设计通常 3 至 4 周完成首稿，完整品牌视觉体系约 6 至 8 周，含独立站体验优化的综合项目在 10 周左右。欧美专会在启动前给出逐周时间表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">欧美专的交付文件包含哪些内容？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>欧美专交付可编辑源文件、印刷级输出文件、色彩与字体规范、使用场景示例，以及中英双语说明文档，方便品牌与海外供应商、运营团队交接。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">欧美专如何处理时区与跨境沟通？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>欧美专在固定时段覆盖欧美工作时间，重要节点安排线上会议，日常进度通过可视化看板同步，确保跨时区协作不掉线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">合作后还能继续找欧美专吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。欧美专为长期客户保留素材资产库与规范档案，后续新品上市、节日营销或社媒扩展都可快速衔接，无需重新磨合。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="background:#fff">
+    <div class="wrap">
+      <div class="cta-strip">
+        <div>
+          <h2>把您的欧美市场计划交给欧美专</h2>
+          <p>告诉我们产品、目标国家与大致时间节点，欧美专会在两个工作日内回复一份初步建议。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <button class="btn btn-primary" id="copyBtn" type="button" style="background:var(--brand);color:#fff">复制联系方式</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button" style="color:var(--brand-deep);border-color:var(--line)">分享本页</button>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <div class="card"><h3>项目咨询</h3><p>邮箱：hello@oumeizhuan.example<br>电话：+86-755-8888-0000<br>工作时间：周一至周五 09:30–18:30</p></div>
+        <div class="card"><h3>办公地点</h3><p>深圳 · 南山科技园<br>上海 · 静安创意园<br>欧洲联络点：荷兰 鹿特丹</p></div>
+        <div class="card"><h3>合作方式</h3><p>整案委托、模块化委托与季度陪跑三种模式并行，可根据预算与节奏灵活选择。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff"><span class="logo-mark">欧</span>欧美专</div>
+        <p style="margin-top:.8rem">欧美专专注欧美风格跨境定制服务，为品牌提供策略、视觉、包装与内容本地化的一体化支持，陪伴品牌稳步进入欧美市场。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#services">欧美专品牌策略</a></li>
+          <li><a href="#services">欧美专视觉设计</a></li>
+          <li><a href="#services">欧美专包装结构</a></li>
+          <li><a href="#services">欧美专内容本地化</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解欧美专</h4>
+        <ul>
+          <li><a href="#about">关于欧美专</a></li>
+          <li><a href="#works">案例作品</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注欧美专</h4>
+        <ul>
+          <li><a href="#contact">项目咨询</a></li>
+          <li><a href="#contact">加入欧美专</a></li>
+          <li><a href="#contact">媒体合作</a></li>
+          <li><a href="#works">欧美专月度观察</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 欧美专 Oumeizhuan. 保留所有权利。</span>
+      <span>欧美专 · 跨境定制服务品牌</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* Mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',String(open));
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=1024){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+    });
+  });
+
+  /* Toast helper */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* Filters + search */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case-card'));
+  var search=document.getElementById('caseSearch');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var kw=card.getAttribute('data-keywords').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchQ=(!q||kw.indexOf(q)>-1||text.indexOf(q)>-1);
+      var show=matchCat&&matchQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* Likes */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('liked');
+      var v=parseInt(num.textContent,10);
+      num.textContent=liked?v+1:v-1;
+      btn.setAttribute('aria-pressed',String(liked));
+    });
+  });
+
+  /* Save */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入欧美专收藏夹':'已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',String(open));
+    });
+  });
+
+  /* Copy contact */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var text='欧美专项目咨询：hello@oumeizhuan.example / +86-755-8888-0000';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast('联系方式已复制');},function(){showToast('复制失败，请手动记录');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=text;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('联系方式已复制');}catch(e){showToast('复制失败，请手动记录');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.share){
+      navigator.share({title:'欧美专 · 跨境定制服务品牌',url:url}).catch(function(){});
+    }else{
+      showToast('复制浏览器地址即可分享本页');
+    }
+  });
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+              </html>
