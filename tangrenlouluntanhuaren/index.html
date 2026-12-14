@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>唐人楼论坛_华人社区交流论坛_海外华人信息平台</title>
+<meta name="description" content="唐人楼论坛是面向华人社区的交流论坛，提供海外生活资讯、城市经验分享、真实点评与互助讨论，让华人在唐人楼论坛畅聊生活、找到同路人。">
+<meta name="keywords" content="唐人楼论坛,华人社区论坛,海外华人交流,唐人楼社区,华人生活资讯">
+<meta property="og:title" content="唐人楼论坛_华人社区交流论坛_海外华人信息平台">
+<meta property="og:description" content="唐人楼论坛聚合华人社区的真实讨论与生活经验，涵盖城市生活、留学就业、美食探店与互助问答。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f5a6b;
+  --brand-dark:#0a3c48;
+  --brand-light:#1f8ba1;
+  --accent:#e08a3c;
+  --accent-light:#f7c98b;
+  --ink:#1c2b33;
+  --muted:#5a6e78;
+  --line:#dbe4e8;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(15,90,107,.08);
+  --shadow-hover:0 14px 32px rgba(15,90,107,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-light)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(15,90,107,.3);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand);color:#fff}
+.nav a[aria-current="true"]{background:#e6f2f5;color:var(--brand-dark);font-weight:700}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.5rem 4vw 1rem}
+  .nav a{padding:.7rem .6rem}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#0a3c48 0%,#0f5a6b 45%,#1f8ba1 100%);
+  color:#eaf6f9;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,138,60,.28),transparent 46%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.2rem 0 3.6rem;position:relative;z-index:2;
+}
+.hero h1{font-size:clamp(1.9rem,1.2rem + 2.6vw,3rem);line-height:1.25;margin:.2rem 0 1rem;letter-spacing:1px}
+.hero h1 span{color:var(--accent-light)}
+.hero p.lead{font-size:1.03rem;color:#c8e4ea;max-width:36rem;margin:0 0 1.6rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.6px;margin-bottom:.6rem;
+}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  transition:transform .18s,box-shadow .18s,background .18s;border:none;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#2a1600;box-shadow:0 8px 22px rgba(224,138,60,.35)}
+.btn-primary:hover{background:#f0a04f;transform:translateY(-2px);color:#2a1600}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);margin-left:.6rem}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:#a9ccd5}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.2)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;padding:2.2rem 0 2.6rem}
+  .hero-figure{order:-1}
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head .kicker{color:var(--accent);font-weight:800;letter-spacing:2px;font-size:.8rem;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.4rem,1.1rem + 1.1vw,2rem);margin:.35rem 0 .7rem;color:var(--brand-dark);line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-card{
+  background:var(--card);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.about-card h3{margin:.1rem 0 .8rem;color:var(--brand-dark);font-size:1.12rem}
+.about-card ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--muted)}
+.about-card li{margin-bottom:.45rem}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* board / filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;max-width:400px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;background:#fbfdfe;color:var(--ink);
+}
+.search-box button{
+  padding:.6rem 1.1rem;border-radius:10px;border:none;background:var(--brand);color:#fff;
+  font-weight:700;cursor:pointer;font-size:.94rem;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-light)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  padding:.36rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--muted);font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card-figure{position:relative;overflow:hidden}
+.card-figure img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .4s}
+.card:hover .card-figure img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,90,107,.9);color:#fff;
+  font-size:.76rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.4px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:.1rem 0 .5rem;font-size:1.06rem;color:var(--brand-dark);line-height:1.45}
+.card-body p{margin:0 0 .9rem;color:var(--muted);font-size:.92rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.83rem;color:#7d919b;border-top:1px dashed var(--line);padding-top:.7rem}
+.actions{display:flex;gap:.5rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.25rem;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand)}
+.act.liked{background:#fdeee1;border-color:var(--accent);color:#a95c12;font-weight:700}
+.act.saved{background:#e6f2f5;border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* highlights */
+.highlight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.highlight{
+  background:linear-gradient(180deg,#ffffff,#f2f9fb);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);transition:.22s;
+}
+.highlight:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand-light)}
+.highlight .num{font-size:1.6rem;font-weight:900;color:var(--brand-light);line-height:1}
+.highlight h3{margin:.5rem 0 .5rem;font-size:1.04rem;color:var(--brand-dark)}
+.highlight p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* news list */
+.news-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:1.6rem}
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  display:flex;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);transition:.22s;align-items:center;
+}
+.news-item:hover{transform:translateX(4px);border-color:var(--brand-light)}
+.news-item img{width:104px;height:78px;object-fit:cover;border-radius:10px;flex-shrink:0}
+.news-item h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-dark);line-height:1.4}
+.news-item p{margin:0;font-size:.85rem;color:var(--muted)}
+.news-item time{font-size:.78rem;color:#8ea2ab}
+.aside-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.aside-box h3{margin-top:0;color:var(--brand-dark);font-size:1.06rem}
+.aside-box ol{padding-left:1.2rem;margin:.6rem 0 0;color:var(--muted)}
+.aside-box li{margin-bottom:.6rem}
+.aside-box li a{color:var(--ink);font-size:.92rem}
+.aside-box li a:hover{color:var(--brand)}
+@media (max-width:900px){.news-grid{grid-template-columns:1fr}}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:.75rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand-light);transition:transform .25s}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:22rem}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand-light));
+  border-radius:20px;padding:2.4rem 2rem;color:#eaf6f9;text-align:center;
+  box-shadow:0 18px 40px rgba(10,60,72,.28);
+}
+.cta-band h2{color:#fff;margin:.1rem 0 .7rem;font-size:clamp(1.3rem,1.1rem + 1vw,1.8rem)}
+.cta-band p{color:#bfdde5;max-width:38rem;margin:0 auto 1.5rem}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.cta-form input{
+  padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.94rem;min-width:240px;
+}
+.cta-form input::placeholder{color:#c9e4ea}
+.form-msg{margin-top:.9rem;font-size:.9rem;color:var(--accent-light);min-height:1.3em}
+
+/* footer */
+.site-footer{background:#0a3c48;color:#a9c7d0;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#a9c7d0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#84a6b0}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 12px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 8px 20px rgba(15,90,107,.4);
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand-light)}
+::selection{background:var(--accent-light);color:#2a1600}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"唐人楼论坛",
+  "alternateName":"唐人楼社区",
+  "url":"https://www.tangrenlou-forum.example/",
+  "description":"唐人楼论坛是面向华人社区的交流论坛，聚合海外生活资讯、城市经验、真实点评与互助问答。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"唐人楼论坛",
+    "logo":"https://www.tangrenlou-forum.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tangrenlou-forum.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="唐人楼论坛首页">
+      <span class="logo-mark" aria-hidden="true">唐</span>
+      <span>唐人楼论坛</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于论坛</a></li>
+        <li><a href="#boards">热门板块</a></li>
+        <li><a href="#highlights">社区亮点</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">华人社区 · 真实交流 · 长期沉淀</span>
+        <h1>唐人楼论坛，<span>华人身边的信息与同路人</span></h1>
+        <p class="lead">在唐人楼论坛，你能读到来自不同城市的真实生活记录，也能把自己的困惑、经验与见解交给社区。这里没有速食式的热闹，只有一群愿意认真回答问题的华人邻居。</p>
+        <a class="btn btn-primary" href="#boards">浏览热门板块</a>
+        <a class="btn btn-ghost" href="#join">发布你的第一篇帖</a>
+        <div class="hero-stats">
+          <div><strong>128,600+</strong><span>注册会员</span></div>
+          <div><strong>41 个</strong><span>城市分站</span></div>
+          <div><strong>9 年</strong><span>社区沉淀</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=70" alt="唐人楼论坛会员在城市街头交流生活经验" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">About Us</div>
+        <h2>唐人楼论坛是什么</h2>
+        <p>唐人楼论坛是一个以华人为核心的社区交流平台。我们把分散在各地的经验、提醒和故事收拢到一处，让后来者少走弯路，也让已经扎根的人找到归属。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>我们相信的经验共享</h3>
+          <p>唐人楼论坛的每一条帖子都来自真实生活：租房合同里的隐藏条款、学校注册的排队顺序、超市里哪种商品更划算、看病预约该怎么准备材料。这些细节不上新闻，却影响每一天。</p>
+          <ul>
+            <li>实名城市分站，同城信息更可信</li>
+            <li>板块 moderator 人工巡查，减少广告与误导</li>
+            <li>精华帖长期置顶，新人可快速检索</li>
+            <li>观点可以不同，但必须基于亲身经历</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70" alt="唐人对论坛会员围坐分享生活资讯与城市心得" width="1000" height="700" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="boards" style="background:#ffffff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Boards</div>
+        <h2>唐人楼论坛热门板块</h2>
+        <p>按主题浏览，或用关键词搜索你关心的内容。点击标签快速筛选，点赞与收藏会即时记录在你的本次浏览中。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索板块关键词，如：租房 / 留学 / 美食" aria-label="搜索论坛板块">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagBar">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="生活">生活</button>
+          <button class="tag-btn" data-tag="留学">留学</button>
+          <button class="tag-btn" data-tag="就业">就业</button>
+          <button class="tag-btn" data-tag="美食">美食</button>
+          <button class="tag-btn" data-tag="互助">互助</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-tag="生活" data-title="同城租房避坑合集">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="唐人楼论坛生活板块展示城市公寓租房信息" width="800" height="450" loading="lazy">
+            <span class="card-tag">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>同城租房避坑合集：押金、账单与退租提醒</h3>
+            <p>从看房清单到退租验房，唐人楼论坛会员整理了一份可执行的租房步骤，重点标注容易忽略的账单分摊与合同附件。</p>
+            <div class="card-meta">
+              <span>浏览 8,420 · 回复 316</span>
+              <div class="actions">
+                <button class="act like" type="button" data-count="128">♥ <span class="num">128</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="留学" data-title="留学注册流程指南">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=70" alt="唐人楼论坛留学板块的校园注册与课程交流场景" width="800" height="450" loading="lazy">
+            <span class="card-tag">留学</span>
+          </div>
+          <div class="card-body">
+            <h3>留学注册流程指南：从入学材料到选课节奏</h3>
+            <p>唐人楼论坛留学板块汇总了常见院校的注册节点、材料清单和选课提醒，帮助新生在第一学期减少手忙脚乱。</p>
+            <div class="card-meta">
+              <span>浏览 6,915 · 回复 274</span>
+              <div class="actions">
+                <button class="act like" type="button" data-count="96">♥ <span class="num">96</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="就业" data-title="海外求职面试经验">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="唐人楼论坛就业板块记录求职面试与简历准备过程" width="800" height="450" loading="lazy">
+            <span class="card-tag">就业</span>
+          </div>
+          <div class="card-body">
+            <h3>海外求职面试经验：简历、沟通与试用期适应</h3>
+            <p>会员分享从投递到转正的完整时间线，讨论面试中的文化差异、薪资谈判和试用期常见的沟通误区。</p>
+            <div class="card-meta">
+              <span>浏览 5,382 · 回复 198</span>
+              <div class="actions">
+                <button class="act like" type="button" data-count="74">♥ <span class="num">74</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="美食" data-title="唐人街区美食探店">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="唐人楼论坛美食板块推荐的中式街边餐馆菜品" width="800" height="450" loading="lazy">
+            <span class="card-tag">美食</span>
+          </div>
+          <div class="card-body">
+            <h3>唐人街区美食探店：小馆、超市与家乡味</h3>
+            <p>哪家面馆分量实在，哪家超市调料更全，节假日聚餐怎么订位。唐人楼论坛美食板块给出可复用的建议清单。</p>
+            <div class="card-meta">
+              <span>浏览 7,640 · 回复 402</span>
+              <div class="actions">
+                <button class="act like" type="button" data-count="152">♥ <span class="num">152</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="互助" data-title="新移民落地互助清单">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=70" alt="唐人楼论坛互助板块中新移民互相交流落地事项" width="800" height="450" loading="lazy">
+            <span class="card-tag">互助</span>
+          </div>
+          <div class="card-body">
+            <h3>新移民落地第一周：证件、交通与生活采购</h3>
+            <p>先办哪件事、哪些材料要提前复印、交通卡怎么选，唐人楼论坛互助板块用问答方式把第一周安排讲清楚。</p>
+            <div class="card-meta">
+              <span>浏览 9,203 · 回复 351</span>
+              <div class="actions">
+                <button class="act like" type="button" data-count="183">♥ <span class="num">183</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-title="家庭看病预约与保险">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=70" alt="唐人楼论坛生活板块讨论家庭就医预约和医保使用" width="800" height="450" loading="lazy">
+            <span class="card-tag">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>家庭看病预约与保险使用：新手最容易卡住的环节</h3>
+            <p>预约系统怎么填、急诊与门诊如何区分、保险报销要准备哪些单据，论坛会员用实际案例逐条拆解。</p>
+            <div class="card-meta">
+              <span>浏览 4,876 · 回复 167</span>
+              <div class="actions">
+                <button class="act like" type="button" data-count="63">♥ <span class="num">63</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyTip">没有找到匹配的板块，试试更换关键词或选择“全部”标签。</div>
+    </div>
+  </section>
+
+  <section id="highlights">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Highlights</div>
+        <h2>唐人楼论坛社区亮点</h2>
+        <p>长期运营带来的秩序感，让交流更高效。以下四项是会员反馈中最常被提及的体验。</p>
+      </div>
+      <div class="highlight-grid">
+        <div class="highlight">
+          <div class="num">01</div>
+          <h3>城市分站，同城更有用</h3>
+          <p>唐人楼论坛按城市划分入口，租房、交通、学校、商超信息优先展示本地内容，减少跨区域误读。</p>
+        </div>
+        <div class="highlight">
+          <div class="num">02</div>
+          <h3>精华沉淀，随时可查</h3>
+          <p>高价值讨论会被整理成精华帖，附更新时间与适用条件，避免旧经验失效仍在流传。</p>
+        </div>
+        <div class="highlight">
+          <div class="num">03</div>
+          <h3>互助问答，回应及时</h3>
+          <p>新手提问区实行值守制，常见问题在数小时内得到回应，复杂问题则引导到对应专题帖继续讨论。</p>
+        </div>
+        <div class="highlight">
+          <div class="num">04</div>
+          <h3>内容审核，减少噪声</h3>
+          <p>版主团队依据社区公约处理广告、引战与虚假信息，让唐人楼论坛的讨论保持可信与可读。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" style="background:#ffffff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">News</div>
+        <h2>唐人楼论坛社区资讯</h2>
+        <p>近期会员关注度较高的话题与活动安排，均由唐人楼论坛编辑部根据站内讨论整理。</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=400&q=70" alt="唐人楼论坛城市交通主题资讯配图" width="400" height="300" loading="lazy">
+            <div>
+              <h3>冬季出行提醒：公共交通调整与通勤替代方案</h3>
+              <p>多个城市分站汇总了线路调整信息，会员补充了换乘与拼车建议，帮助通勤族提前规划时段。</p>
+              <time datetime="2026-12-01">2026-12-01</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=400&q=70" alt="唐人楼论坛教育话题资讯配图" width="400" height="300" loading="lazy">
+            <div>
+              <h3>片区学校开放日指南：如何高效了解课程与师资</h3>
+              <p>论坛教育板块整理了开放日提问清单，涵盖课程设置、语言支持和家长沟通渠道等关注点。</p>
+              <time datetime="2026-11-26">2026-11-26</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=400&q=70" alt="唐人楼论坛职场互助主题资讯配图" width="400" height="300" loading="lazy">
+            <div>
+              <h3>年末跳槽季：唐人楼论坛会员分享的简历修改思路</h3>
+              <p>多位会员以匿名方式公开了修改前后对比，强调用具体成果替代职责描述，减少空泛表达。</p>
+              <time datetime="2026-11-18">2026-11-18</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=400&q=70" alt="唐人楼论坛线下聚会活动资讯配图" width="400" height="300" loading="lazy">
+            <div>
+              <h3>岁末邻里聚会招募：小型见面会与经验分享</h3>
+              <p>唐人楼论坛将在多个城市组织小型见面会，主题围绕新居安顿、亲子教育与副业尝试。</p>
+              <time datetime="2026-11-09">2026-11-09</time>
+            </div>
+          </article>
+        </div>
+        <aside class="aside-box" aria-label="本周热帖">
+          <h3>本周热帖榜</h3>
+          <ol>
+            <li><a href="#boards">公寓水电账单怎么看？会员逐项拆解</a></li>
+            <li><a href="#boards">新手超市采购清单，哪些调料值得囤</a></li>
+            <li><a href="#boards">面试后如何写感谢邮件，语言分寸怎么把握</a></li>
+            <li><a href="#boards">带孩子适应新环境，家长需要关注的四个细节</a></li>
+            <li><a href="#boards">租房押金争议如何沟通，附实际对话示例</a></li>
+          </ol>
+          <p style="font-size:.86rem;color:#7d919b;margin:.9rem 0 0;">榜单每小时由唐人楼论坛热榜系统更新，仅统计真实互动数据。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>唐人楼论坛常见问答</h2>
+        <p>关于注册、发帖与社区规则，这里给出最直接的说明。点击问题即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">唐人楼论坛适合哪些人使用？</button>
+          <div class="faq-a"><p>适合刚落地的新移民、在读学生、长期居住的华人家庭以及准备搬迁或转学的人群。只要你有真实经历愿意分享，或有具体问题需要邻里解答，都能在这里找到对应的板块。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">发布内容需要注意什么？</button>
+          <div class="faq-a"><p>请尽量提供时间、城市和适用条件，避免只写结论。涉及个人信息的截图要打码，涉及交易与服务的帖子请放在指定板块并注明风险。唐人楼论坛鼓励经验分享，不鼓励广告刷屏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何找到本城市的讨论？</button>
+          <div class="faq-a"><p>在热门板块中使用关键词搜索，例如输入城市名加“租房”或“学校”，也可以直接浏览城市分站入口。筛选标签与搜索框可以组合使用，结果会即时更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">帖子的可信度如何保证？</button>
+          <div class="faq-a"><p>唐人楼论坛采用精华帖标注、更新时间提示与版主巡查机制。遇到政策或费用类信息，建议同时查看最近三个月内的回复，确认是否仍然适用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以申请成为板块志愿者吗？</button>
+          <div class="faq-a"><p>可以。长期活跃、熟悉本地生活且乐于解答的会员，可在个人中心提交申请。审核通过后会参与精华整理与问答值守，共同维护唐人楼论坛的讨论质量。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>加入唐人楼论坛，把经验留给下一位邻居</h2>
+        <p>留下邮箱，我们会发送新人指引、板块地图与发帖规范。你的一条回复，可能就是别人少走的一次弯路。</p>
+        <form class="cta-form" id="joinForm" novalidate>
+          <input type="email" id="joinEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址">
+          <button class="btn btn-primary" type="submit">获取新人指引</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </form>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>唐人楼论坛</h4>
+        <p style="font-size:.9rem;color:#a9c7d0;margin:0;">唐人楼论坛是面向华人社区的交流平台，围绕海外生活、城市经验、学习教育与互助问答持续沉淀真实内容。</p>
+      </div>
+      <div>
+        <h4>板块导航</h4>
+        <ul>
+          <li><a href="#boards">生活板块</a></li>
+          <li><a href="#boards">留学板块</a></li>
+          <li><a href="#boards">就业板块</a></li>
+          <li><a href="#boards">美食板块</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#about">社区公约</a></li>
+          <li><a href="#news">社区资讯</a></li>
+          <li><a href="#join">新人指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：service@tangrenlou-forum.example</li>
+          <li>在线时段：周一至周六 9:00–18:00</li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 唐人楼论坛 · 华人社区交流平台</span>
+      <span>内容由会员共同维护，唐人楼论坛保留审核与整理权利。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+      }else{
+        numEl.textContent = n;
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagMatch = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var qMatch = !q || text.indexOf(q) > -1;
+      var show = tagMatch && qMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  document.getElementById('tagBar').addEventListener('click', function(e){
+    var b = e.target.closest('.tag-btn');
+    if(!b) return;
+    document.querySelectorAll('.tag-btn').forEach(function(t){ t.classList.remove('active'); });
+    b.classList.add('active');
+    currentTag = b.dataset.tag;
+    applyFilter();
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选：' + (searchInput.value.trim() || '全部'));
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* 提交反馈 */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = joinEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      formMsg.textContent = '邮箱格式看起来不太对，请检查后再试一次。';
+      return;
+    }
+    formMsg.textContent = '提交成功！新人指引已发送至 ' + v + '，请注意查收。';
+    joinEmail.value = '';
+    showToast('已加入唐人楼论坛新人指引计划');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 当前区块高亮 */
+  var sections = ['about','boards','highlights','news','faq','join'].map(function(id){ return document.getElementById(id); });
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + id){
+              a.setAttribute('aria-current','true');
+            }else{
+              a.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
